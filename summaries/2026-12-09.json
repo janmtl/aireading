@@ -1,0 +1,11 @@
+{
+  "items": [],
+  "trends": [
+    "Summary generation failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgr"
+  ],
+  "summary": "Unable to generate AI summary due to an error. Please check logs.",
+  "generated_at": "2026-12-09T14:10:17.799560",
+  "model": "claude-sonnet-5",
+  "total_items_analyzed": 163,
+  "generation_error": "400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChrHY3BC6YVWjfQgYZSEs, path: /v1/messages, type: invalid_request_error)"
+}
